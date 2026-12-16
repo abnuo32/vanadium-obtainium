@@ -1,2 +1,2 @@
-https://apps.grapheneos.org/packages/app.vanadium.browser/815405833/base.apk
-https://apps.grapheneos.org/packages/app.vanadium.trichromelibrary/815405833/base.apk
+https://apps.grapheneos.org/packages/app.vanadium.browser/815410733/base.apk
+https://apps.grapheneos.org/packages/app.vanadium.trichromelibrary/815410733/base.apk
